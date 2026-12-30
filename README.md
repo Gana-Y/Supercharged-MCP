@@ -345,6 +345,7 @@ AI Model ➔ Web Search ➔ Headless Browser Navigation ➔ HTML to Markdown
 | **Puppeteer** | `stdio` | `npx -y @modelcontextprotocol/server-puppeteer` | None | Headless Chrome automation: navigate pages, click buttons, fill forms, take screenshots. |
 | **Playwright** | `stdio` | `npx -y @executeautomation/playwright-mcp-server` | None | Cross-browser automated testing, end-to-end user journey validation, DOM interaction. |
 | **Firecrawl** | `stdio` | `npx -y firecrawl-mcp` | `FIRECRAWL_API_KEY` | Deep website crawling, recursive sub-page extraction, clean structured JSON output. |
+| **[Altworthy MCP](https://altworthy.com/agents)** | `Streamable HTTP` | `https://altworthy.com/mcp` | No credentials for lookups. OAuth for submissions, corrections and status checks. | Find alternatives to Big Tech apps and compare up to four products by owner, price and license. Check the source and date behind each fact. |
 
 ---
 
